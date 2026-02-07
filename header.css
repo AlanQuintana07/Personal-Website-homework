@@ -1,0 +1,40 @@
+.header {
+    display: flex;
+    background-color: darkblue;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    text-transform: uppercase;
+    margin: .25rem .25rem;
+}
+
+.header nav {
+    display: flex;
+    text-align: center;
+
+}
+
+.header a {
+    color: white;
+    padding: .5rem;
+    text-decoration: none;
+}
+
+.header a:hover {
+    background-color: lightblue;
+}
+
+@media (width >= 600px) {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+  }
+  .header nav {
+    display: flex;
+  }
+}

@@ -1,0 +1,19 @@
+.about-me {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    text-wrap: balance;
+}
+
+section {
+    border-top: .25rem solid red;
+    padding-bottom: 1rem;
+}
+
+img {
+    max-width: 350px;
+}
